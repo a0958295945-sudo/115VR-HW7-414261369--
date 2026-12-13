@@ -1,34 +1,9 @@
-%YAML 1.1
-%TAG !u! tag:unity3d.com,2011:
---- !u!114 &11400000
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fcf7219bab7fe46a1ad266029b2fee19, type: 3}
-  m_Name: Readme
-  m_EditorClassIdentifier: 
-  icon: {fileID: 2800000, guid: 727a75301c3d24613a3ebcec4a24c2c8, type: 3}
-  title: URP Empty Template
-  sections:
-  - heading: Welcome to the Universal Render Pipeline
-    text: This template includes the settings and assets you need to start creating with the Universal Render Pipeline.
-    linkText: 
-    url:
-  - heading: URP Documentation
-    text:
-    linkText: Read more about URP
-    url: https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@latest
-  - heading: Forums
-    text:
-    linkText: Get answers and support
-    url: https://forum.unity.com/forums/universal-render-pipeline.383/
-  - heading: Report bugs
-    text:
-    linkText: Submit a report
-    url: https://unity3d.com/unity/qa/bug-reporting
-  loadedLayout: 1
+1.專案截圖
+ 
+2.github連結
+ https://github.com/a0958295945-sudo/115VR-HW7-414261369--
+3.youtube連結
+ https://youtu.be/MsnXNrj2aWo
+4.說明製作流程和相關操作
+  製作時，我先拉好地板跟主角，寫程式使他可以左右移動，還順便用內建的球體跟圓柱體幫主角拼出頭、眼睛跟頭頂接金幣的盤子，並幫其上色愛。接著我做出了金、銀、銅三種硬幣的 Prefab，設定好碰到角色就會消失並加分的機制，然後寫了一個產生器，讓系統每隔一段時間就在畫面上方隨機位置丟硬幣下來。最後再加上畫面的 UI 文字跟導演腳本，負責處理右上角的 60 秒倒數，還有接到硬幣時讓左上角的分數即時跳動。
+
